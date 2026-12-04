@@ -115,7 +115,7 @@ These pages/files will be provided by another student; they are not included in 
 
 - Contribution page: `https://USERNAME.github.io/vistula-task-manager/contribution.html`
 - Contribution JSON: `https://USERNAME.github.io/vistula-task-manager/contribution.json`
-- Pull Request link(s): `[Add the actual Pull Request URL(s) here]`
+
 
 Replace `USERNAME` and the Pull Request placeholder with real values when available. The contribution link in the app points to `contribution.html`, which will work once that file is added.
 
